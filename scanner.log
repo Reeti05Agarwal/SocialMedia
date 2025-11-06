@@ -1,0 +1,87 @@
+2025-10-29 05:35:48,451 - INFO - root - Logging configured. Starting tool execution.
+2025-10-29 05:35:48,451 - INFO - root - --- STARTING PROFILE SCAN: elonmusk on twitter ---
+2025-10-29 05:35:48,451 - INFO - root - Attempting to fetch data for 'elonmusk' on twitter...
+2025-10-29 05:35:48,451 - INFO - root - Data retrieved successfully. Found 3 potential lookalikes.
+2025-10-29 05:35:48,451 - INFO - root - Profile scan completed.
+2025-10-29 05:35:53,670 - INFO - root - Logging configured. Starting tool execution.
+2025-10-29 05:35:53,670 - INFO - root - --- STARTING PROFILE SCAN: elonmusk on twitter ---
+2025-10-29 05:35:53,670 - INFO - root - Attempting to fetch data for 'elonmusk' on twitter...
+2025-10-29 05:35:53,670 - INFO - root - Data retrieved successfully. Found 3 potential lookalikes.
+2025-10-29 05:35:53,670 - INFO - root - Profile scan completed.
+2025-10-29 05:36:07,327 - INFO - root - Logging configured. Starting tool execution.
+2025-10-29 05:36:07,327 - INFO - root - --- STARTING PROFILE SCAN: narendramodi on twitter ---
+2025-10-29 05:36:07,328 - INFO - root - Attempting to fetch data for 'narendramodi' on twitter...
+2025-10-29 05:36:07,328 - INFO - root - Data retrieved successfully. Found 3 potential lookalikes.
+2025-10-29 05:36:07,328 - INFO - root - Profile scan completed.
+2025-10-29 08:22:23,404 - INFO - root - Logging configured (verbose=True).
+2025-10-29 08:22:23,404 - INFO - root - Starting profile scan for elonmusk on twitter (mock=True)
+2025-10-29 08:22:23,404 - INFO - root - Mock fetch for elonmusk on twitter
+2025-10-29 08:22:23,404 - DEBUG - root - Scanned elonnmussk -> risk=95 reasons=['HIGH RISK: strong indicators of impersonation.', 'Handle very similar (similarity 0.89)', 'Display name is nearly identical (similarity 0.95)', 'Bio text looks very similar (similarity 1.00)', 'Follower/following pattern strongly differs from target (bot-like).', 'Very new account (10 days old).']
+2025-10-29 08:22:23,405 - DEBUG - root - Scanned elonfan2024 -> risk=53 reasons=['MEDIUM RISK: contains concerning indicators.', 'Handle somewhat similar (similarity 0.42)', 'Display name very similar (similarity 0.82)', 'Follower/following pattern strongly differs from target (bot-like).']
+2025-10-29 08:22:23,406 - DEBUG - root - Scanned el0nmusk -> risk=81 reasons=['HIGH RISK: strong indicators of impersonation.', 'Handle very similar (similarity 0.88)', 'Display name is nearly identical (similarity 1.00)', 'Follower/following pattern strongly differs from target (bot-like).', 'Relatively new account (50 days).']
+2025-10-29 08:22:23,407 - DEBUG - root - Scanned official_elon -> risk=55 reasons=['MEDIUM RISK: contains concerning indicators.', 'Follower/following pattern strongly differs from target (bot-like).']
+2025-10-29 08:22:35,498 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:22:35,499 - INFO - root - Starting profile scan for elonmusk on twitter (mock=True)
+2025-10-29 08:22:35,499 - INFO - root - Mock fetch for elonmusk on twitter
+2025-10-29 08:36:18,127 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:36:18,127 - INFO - root - Starting profile scan for elonmusk on twitter (mock=False)
+2025-10-29 08:36:18,127 - ERROR - root - Failed to fetch profiles: name 'fetch_profiles_for_platform' is not defined
+Traceback (most recent call last):
+  File "/home/kali/Documents/socialMediaImpersonator/scanner.py", line 384, in run_profile_scan
+    target, suspects = fetch_profiles_for_platform(target_username, platform, use_mock=use_mock)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'fetch_profiles_for_platform' is not defined
+2025-10-29 08:36:57,469 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:36:57,469 - INFO - root - Starting profile scan for elonmusk on twitter (mock=False)
+2025-10-29 08:36:57,469 - ERROR - root - Failed to fetch profiles: fetch_profiles_for_platform() got an unexpected keyword argument 'use_mock'
+Traceback (most recent call last):
+  File "/home/kali/Documents/socialMediaImpersonator/scanner.py", line 384, in run_profile_scan
+    target, suspects = fetch_profiles_for_platform(target_username, platform, use_mock=use_mock)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: fetch_profiles_for_platform() got an unexpected keyword argument 'use_mock'
+2025-10-29 08:37:32,744 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:37:32,744 - INFO - root - Starting profile scan for elonmusk on twitter (mock=False)
+2025-10-29 08:37:32,744 - ERROR - root - Failed to fetch profiles: fetch_profiles_for_platform() got an unexpected keyword argument 'use_mock'
+Traceback (most recent call last):
+  File "/home/kali/Documents/socialMediaImpersonator/scanner.py", line 384, in run_profile_scan
+    target, suspects = fetch_profiles_for_platform(target_username, platform, use_mock=use_mock)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: fetch_profiles_for_platform() got an unexpected keyword argument 'use_mock'
+2025-10-29 08:38:43,965 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:38:43,965 - INFO - root - Starting profile scan for elonmusk on twitter (mock=False)
+2025-10-29 08:38:44,740 - ERROR - root - Failed to fetch profiles: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File "/home/kali/Documents/socialMediaImpersonator/scanner.py", line 405, in run_profile_scan
+    target, suspects = fetch_profiles_for_platform(target_username, platform, use_mock=use_mock)
+    ^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+2025-10-29 08:40:46,637 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:40:46,638 - INFO - root - Starting profile scan for elonmusk on twitter (mock=False)
+2025-10-29 08:45:10,123 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:45:10,123 - INFO - root - Starting profile scan for Zendaya on twitter (mock=False)
+2025-10-29 08:46:20,243 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:46:20,243 - INFO - root - Starting profile scan for erinmayadarke on twitter (mock=False)
+2025-10-29 08:49:37,616 - INFO - root - Logging configured (verbose=False).
+2025-10-29 08:49:37,616 - INFO - root - Starting profile scan for erinmayadarke on twitter (mock=False)
+2025-10-29 08:53:38,127 - INFO - Logging configured (verbose=False).
+2025-10-29 08:53:38,128 - INFO - Starting profile scan for erinmayadarke on twitter
+2025-10-29 08:53:38,930 - INFO - Scraping Nitter for similar profiles...
+2025-10-29 08:53:40,227 - INFO - Found 0 potential accounts
+2025-10-29 08:54:02,212 - INFO - Logging configured (verbose=True).
+2025-10-29 08:54:02,213 - INFO - Starting profile scan for erinmayadarke on twitter
+2025-10-29 08:54:02,965 - INFO - Scraping Nitter for similar profiles...
+2025-10-29 08:54:03,629 - INFO - Found 0 potential accounts
+2025-10-29 09:00:15,943 - INFO - Logging configured (verbose=False).
+2025-10-29 09:00:15,943 - INFO - Starting profile scan for erinmayadarke on twitter
+2025-10-29 09:00:17,838 - INFO - Launching Selenium and searching Twitter for user 'erinmayadarke'...
+2025-10-29 09:00:25,153 - INFO - Found 0 potential impersonators
+2025-10-29 09:00:35,707 - INFO - Logging configured (verbose=False).
+2025-10-29 09:00:35,707 - INFO - Starting profile scan for erindarke on twitter
+2025-10-29 09:00:36,085 - INFO - Launching Selenium and searching Twitter for user 'erindarke'...
+2025-10-29 09:00:44,062 - INFO - Found 0 potential impersonators
+2025-10-29 09:02:13,782 - INFO - Logging configured (verbose=False).
+2025-10-29 09:02:13,782 - INFO - Starting profile scan for elonmusk on twitter
+2025-10-29 09:03:14,155 - INFO - Logging configured (verbose=False).
+2025-10-29 09:03:14,156 - INFO - Starting profile scan for erindarke on twitter
+2025-10-29 09:03:14,156 - INFO - Scraping Nitter for similar profiles...
+2025-10-29 09:03:14,951 - INFO - Found 0 potential accounts
